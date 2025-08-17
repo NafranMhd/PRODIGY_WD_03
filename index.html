@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Tic-Tac-Toe</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Fredoka+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>TIC-TAC-TOE CHAMPION</h1>
+            <p class="subtitle">The ultimate strategy game for all ages</p>
+            <div class="divider"></div>
+        </header>
+
+        <div class="game-container">
+            <!-- Game Board Section -->
+            <div class="board-section">
+                <div class="panel">
+                    <h2 class="board-title">Game Board</h2>
+                    <div class="board-container">
+                        <div id="win-line" class="win-line" style="display: none"></div>
+                        <div class="board-grid" id="game-board">
+                            <!-- Cells will be added by JavaScript -->
+                        </div>
+                    </div>
+                    
+                    <div id="status" class="status">Player X's Turn</div>
+                    
+                    <div class="controls">
+                        <button id="reset-game" class="btn btn-primary">
+                            <i class="fas fa-sync-alt"></i> New Game
+                        </button>
+                        <button id="toggle-mode" class="btn btn-secondary">
+                            <i class="fas fa-robot"></i> Play vs Computer
+                        </button>
+                        <button id="reset-scores" class="btn btn-secondary">
+                            <i class="fas fa-trash-alt"></i> Reset Scores
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Dashboard Section -->
+            <div class="dashboard-section">
+                <div class="panel">
+                    <h2 class="score-title">Scoreboard</h2>
+                    
+                    <div class="scoreboard">
+                        <div class="scores">
+                            <div class="score-card player-x" id="score-x-card">
+                                <div class="player-icon">X</div>
+                                <div class="player-name">Player X</div>
+                                <div id="score-x" class="score-value">0</div>
+                            </div>
+                            
+                            <div class="score-card player-draw" id="score-draw-card">
+                                <div class="player-icon">=</div>
+                                <div class="player-name">Draws</div>
+                                <div id="score-draw" class="score-value">0</div>
+                            </div>
+                            
+                            <div class="score-card player-o" id="score-o-card">
+                                <div class="player-icon">O</div>
+                                <div class="player-name">Player O</div>
+                                <div id="score-o" class="score-value">0</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="game-info">
+                        <h3 class="info-title">How to Play</h3>
+                        <ul class="info-list">
+                            <li>
+                                <i class="fas fa-circle"></i>
+                                Players take turns placing X and O on the grid
+                            </li>
+                            <li>
+                                <i class="fas fa-circle"></i>
+                                First to get 3 in a row (any direction) wins
+                            </li>
+                            <li>
+                                <i class="fas fa-circle"></i>
+                                Try to block your opponent while building your own line
+                            </li>
+                            <li>
+                                <i class="fas fa-circle"></i>
+                                If all cells are filled without a winner, it's a draw
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <footer class="footer">
+            <p>© <span id="current-year"></span> Tic-Tac-Toe Pro. All rights reserved.</p>
+            <p>Made with ❤️ for players of all ages</p>
+        </footer>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
